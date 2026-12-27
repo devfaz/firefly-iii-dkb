@@ -1,7 +1,6 @@
 on:
   push:
-    branches:
-      - main
+
 env:
   IMAGE: ghcr.io/devfaz/firefly-iii-dkb
   REGISTRY: ghcr.io
